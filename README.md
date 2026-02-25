@@ -1,4 +1,4 @@
-# Problem Solving with Python — Chapter YY: ZZ
+# Problem Solving with Python — Chapter 11: Discover Driving Directions
 
 This repository contains the chapter and active-learning exercise code associated with this chapter in the book *Problem Solving with Python: Using Computational Thinking in Everyday Life* by Michael D. Smith (2026), which is available from [MIT Press](https://mitpress.mit.edu/9780262383677/problem-solving-with-python/) and [Amazon](https://www.amazon.com/Problem-Solving-Python-Computational-Thinking/dp/0262552841/).
 
@@ -19,8 +19,8 @@ If you're using GitHub Codespaces, click the green "Code" button on this repo's 
 Otherwise, in your IDE's terminal window, type the following commands:
 
 ```bash
-git clone https://github.com/pswp-book/chapYY.git
-cd chapYY
+git clone https://github.com/pswp-book/chap11.git
+cd chap11
 ```
 
 ## (Optional) Create and activate a virtual environment
@@ -54,4 +54,29 @@ If you find a problem in this chapter’s code (typo, bug, or mismatch with the 
 
 ## Short description of the repo's files
 
-FIXME
+`pin.py`: Definition of our Pin data type. Run by itself, it runs some tests.
+
+`maze.py`: Definition of our Maze data type. Run by itself, it runs some tests.
+
+`city.py`: Definition of the CitySqGrid data type. Run by itself, it runs some
+tests.
+
+`walk.py`: A simple script that allows us to direct a walk around a city.
+
+`dogwalk.py`: An implementation of a self-avoiding random walk.
+
+`sim.py`: An implementation of a self-avoiding random walk simulation that
+invokes `dogwalk` on a specified square-grid city for a specified number
+of trials.
+
+`wander.py`: A version of `dogwalk.py` with pins in the city map.
+
+`directions0.py`: A first start at actual driving directions.
+
+`directions-dfs.py`: A depth-first-search (dfs) approach that produces driving
+directions.
+
+`directions-bfs.py`: A breadth-first-search (bfs) approach that produces
+directions that take the shortest path from start to goal.
+
+`ale*.py`: Starter code for select ALEs.
